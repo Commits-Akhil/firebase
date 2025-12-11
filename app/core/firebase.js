@@ -6,14 +6,16 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAokkbtG4DJ_Hpm5cNDYJQWw3rp6hKBHis",
-  authDomain: "todo-list67.firebaseapp.com",
-  projectId: "todo-list67",
-  storageBucket: "todo-list67.firebasestorage.app",
-  messagingSenderId: "1010902594702",
-  appId: "1:1010902594702:web:13f1d446e80f776fef45df"
+  apiKey: "AIzaSyBjS_MQodp8vArj268INUxa0XkkVQJ6Ipw",
+  authDomain: "skill-lab-c3fd0.firebaseapp.com",
+  projectId: "skill-lab-c3fd0",
+  storageBucket: "skill-lab-c3fd0.firebasestorage.app",
+  messagingSenderId: "267044364563",
+  appId: "1:267044364563:web:f6aa05b6ad941684d2bae6"
 };
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
+
+// Initialize Firebase Authentication and get a reference to the service
 export const auth = getAuth(app);
